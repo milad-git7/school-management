@@ -4,25 +4,179 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>عنوان صفحه | مدرسه سبز</title>
+    <meta name="description" content="ورود به سامانه مدیریت مدرسه">
+    <title>ورود به سامانه | مدرسه هوشمند</title>
 
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/page/login.css">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
 </head>
+<body class="login-page">
 
-<body>
+    <main class="login-container">
 
-    <main class="container">
-        <section class="setup-message">
-            <h1>مدرسه سبز</h1>
-            <p>این صفحه در حال آماده‌سازی است.</p>
+        <!-- بخش معرفی سامانه -->
+        <section class="login-intro">
 
-            <a href="../index.html" class="btn btn-primary">
-                بازگشت به صفحه اصلی
+            <a href="../index.html" class="login-brand">
+                <span class="login-brand-icon">م</span>
+                <span>
+                    <strong>مدرسه هوشمند</strong>
+                    <small>سامانه مدیریت مدرسه</small>
+                </span>
             </a>
+
+            <div class="login-intro-content">
+                <span class="login-intro-label">خانه و مدرسه، همراه با هم</span>
+
+                <h1>
+                    مدیریت هوشمند
+                    <span>آموزش و یادگیری</span>
+                </h1>
+
+                <p>
+                    با ورود به سامانه مدرسه هوشمند، به اطلاعات آموزشی،
+                    برنامه‌های درسی و امکانات اختصاصی خود دسترسی داشته باشید.
+                </p>
+
+                <div class="login-feature-list">
+                    <div class="login-feature">
+                        <span>✓</span>
+                        دسترسی آسان به اطلاعات آموزشی
+                    </div>
+
+                    <div class="login-feature">
+                        <span>✓</span>
+                        ارتباط بهتر میان خانه و مدرسه
+                    </div>
+
+                    <div class="login-feature">
+                        <span>✓</span>
+                        مشاهده سریع گزارش‌ها و اطلاعیه‌ها
+                    </div>
+                </div>
+            </div>
+
+            <div class="login-intro-footer">
+                © تمامی حقوق برای سامانه مدیریت مدرسه محفوظ است.
+            </div>
+
+            <div class="login-decoration decoration-one"></div>
+            <div class="login-decoration decoration-two"></div>
+
         </section>
+
+        <!-- بخش فرم ورود -->
+        <section class="login-form-section">
+
+            <div class="login-form-wrapper">
+
+                <a href="../index.html" class="login-back-home">
+                    <span>→</span>
+                    بازگشت به صفحه اصلی
+                </a>
+
+                <div class="login-heading">
+                    <div class="login-heading-icon">♙</div>
+                    <h2>خوش آمدید!</h2>
+                    <p>برای ورود به سامانه، اطلاعات خود را وارد کنید.</p>
+                </div>
+
+                <!-- انتخاب نقش -->
+                <div class="login-role-section">
+                    <h3>نوع حساب کاربری را انتخاب کنید</h3>
+
+                    <div class="login-role-grid">
+
+                        <a href="admin.html" class="login-role-card">
+                            <span class="login-role-icon admin-icon">▦</span>
+                            <strong>مدیریت</strong>
+                            <small>ورود مدیر مدرسه</small>
+                        </a>
+
+                        <a href="student.html" class="login-role-card">
+                            <span class="login-role-icon student-icon">♙</span>
+                            <strong>دانش‌آموز</strong>
+                            <small>ورود دانش‌آموز</small>
+                        </a>
+
+                        <a href="parent.html" class="login-role-card">
+                            <span class="login-role-icon parent-icon">♧</span>
+                            <strong>والدین</strong>
+                            <small>ورود اولیا</small>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="login-divider">
+                    <span>فرم ورود نمایشی</span>
+                </div>
+
+                <form class="login-form" action="#" method="get">
+
+                    <div class="login-input-group">
+                        <label for="username">نام کاربری</label>
+                        <div class="login-input-wrapper">
+                            <span>♙</span>
+                            <input
+                                type="text"
+                                id="username"
+                                name="username"
+                                placeholder="نام کاربری خود را وارد کنید"
+                                autocomplete="username"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <div class="login-input-group">
+                        <label for="password">رمز عبور</label>
+                        <div class="login-input-wrapper">
+                            <span>♧</span>
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="رمز عبور خود را وارد کنید"
+                                autocomplete="current-password"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <div class="login-form-options">
+                        <label class="login-remember">
+                            <input type="checkbox" name="remember">
+                            <span>مرا به خاطر بسپار</span>
+                        </label>
+
+                        <a href="#help" class="login-help-link">
+                            راهنمای ورود
+                        </a>
+                    </div>
+
+                    <button type="submit" class="login-submit-button">
+                        ورود به سامانه
+                        <span>←</span>
+                    </button>
+
+                </form>
+
+
+                <div class="login-bottom">
+                    <a href="../index.html">صفحه اصلی</a>
+                    <span>•</span>
+                    <span>نسخه نمایشی سامانه</span>
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
 
 </body>
 </html>
+

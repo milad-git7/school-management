@@ -1,28 +1,1171 @@
 
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>عنوان صفحه | مدرسه سبز</title>
+    <meta name="description" content="پنل دانش‌آموزی مدرسه سبز">
+
+    <meta name="theme-color" content="#14532d">
+
+    <title>پنل دانش‌آموز | مدرسه سبز</title>
 
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/page/student.css">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
 </head>
 
-<body>
+<body class="student-body">
 
-    <main class="container">
-        <section class="setup-message">
-            <h1>مدرسه سبز</h1>
-            <p>این صفحه در حال آماده‌سازی است.</p>
+    <!-- MOBILE MENU -->
+    <input type="checkbox" id="student-sidebar-toggle"
+           class="student-sidebar-toggle">
 
-            <a href="../index.html" class="btn btn-primary">
-                بازگشت به صفحه اصلی
-            </a>
-        </section>
-    </main>
+    <label for="student-sidebar-toggle"
+           class="student-sidebar-overlay"></label>
+
+
+    <div class="student-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="student-sidebar">
+
+            <div class="student-sidebar-header">
+
+                <a href="../index.html" class="brand">
+
+                    <span class="brand-icon">م</span>
+
+                    <span class="brand-text">
+                        <strong>مدرسه سبز</strong>
+                        <small>سامانه آموزشی</small>
+                    </span>
+
+                </a>
+
+                <label for="student-sidebar-toggle"
+                       class="student-sidebar-close">
+                    ×
+                </label>
+
+            </div>
+
+
+            <!-- STUDENT PROFILE -->
+            <div class="student-sidebar-profile">
+
+                <div class="student-profile-avatar">
+                    ع
+                </div>
+
+                <div class="student-profile-info">
+
+                    <strong>علی محمدی</strong>
+
+                    <span>دانش‌آموز پایه دهم</span>
+
+                </div>
+
+                <span class="student-online-status"></span>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+            <nav class="student-nav">
+
+                <span class="student-nav-title">
+                    فضای دانش‌آموزی
+                </span>
+
+
+                <a href="student.html"
+                   class="student-nav-link active">
+
+                    <span class="student-menu-icon">▦</span>
+
+                    <span>داشبورد</span>
+
+                </a>
+
+
+                <a href="#grade-table" class="student-nav-link">
+
+                    <span class="student-menu-icon">▤</span>
+
+                    <span>نمرات و کارنامه</span>
+
+                </a>
+
+
+                <a href="#schedule" class="student-nav-link">
+
+                    <span class="student-menu-icon">▦</span>
+
+                    <span>برنامه هفتگی</span>
+
+                </a>
+
+
+                <a href="#homework" class="student-nav-link">
+
+                    <span class="student-menu-icon">✎</span>
+
+                    <span>تکالیف من</span>
+
+                    <span class="student-menu-count">۳</span>
+
+                </a>
+
+
+                <a href="#attendance" class="student-nav-link">
+
+                    <span class="student-menu-icon">◷</span>
+
+                    <span>حضور و غیاب</span>
+
+                </a>
+
+
+                <a href="#announcements" class="student-nav-link">
+
+                    <span class="student-menu-icon">✉</span>
+
+                    <span>اطلاعیه‌ها</span>
+
+                    <span class="student-menu-count">۲</span>
+
+                </a>
+
+
+                <span class="student-nav-title student-nav-secondary">
+                    حساب کاربری
+                </span>
+
+
+                <a href="#profile" class="student-nav-link">
+
+                    <span class="student-menu-icon">♙</span>
+
+                    <span>پروفایل من</span>
+
+                </a>
+
+
+            </nav>
+
+
+            <!-- SIDEBAR FOOTER -->
+            <div class="student-sidebar-bottom">
+
+                <div class="student-help-box">
+
+                    <span class="student-help-icon">?</span>
+
+                    <strong>به راهنمایی نیاز داری؟</strong>
+
+                    <p>
+                        اگر درباره امکانات سامانه سوالی داری،
+                        راهنمای دانش‌آموزان را مشاهده کن.
+                    </p>
+
+                    <a href="#help">
+                        راهنمای سامانه ←
+                    </a>
+
+                </div>
+
+
+                <a href="../index.html" class="student-exit">
+
+                    <span>↩</span>
+
+                    خروج از پنل
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN -->
+        <div class="student-main">
+
+
+            <!-- TOPBAR -->
+            <header class="student-topbar">
+
+                <div class="student-topbar-right">
+
+                    <label for="student-sidebar-toggle"
+                           class="student-mobile-menu">
+                        ☰
+                    </label>
+
+                    <div class="student-page-title">
+
+                        <h1>داشبورد من</h1>
+
+                        <p>همه چیز برای یک روز موفق آماده است!</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="student-topbar-left">
+
+                    <div class="student-year">
+                        سال تحصیلی ۱۴۰۵ - ۱۴۰۶
+                    </div>
+
+
+                    <a href="#announcements"
+                       class="student-notification"
+                       aria-label="اطلاعیه‌ها">
+
+                        ♧
+
+                        <span></span>
+
+                    </a>
+
+
+                    <a href="#profile" class="student-topbar-user">
+
+                        <div class="student-topbar-avatar">
+                            ع
+                        </div>
+
+                        <div>
+                            <strong>علی محمدی</strong>
+                            <span>دهم تجربی</span>
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </header>
+
+
+            <!-- CONTENT -->
+            <main class="student-content">
+
+
+                <!-- WELCOME -->
+                <section class="student-welcome">
+
+                    <div class="student-welcome-content">
+
+                        <span class="student-welcome-label">
+                            پنل اختصاصی دانش‌آموز
+                        </span>
+
+                        <h2>
+                            سلام علی عزیز! 👋
+                        </h2>
+
+                        <p>
+                            به روز جدیدت خوش آمدی.
+                            با برنامه‌ریزی درست می‌توانی
+                            به تمام هدف‌های تحصیلی‌ات برسی.
+                        </p>
+
+                        <a href="#schedule" class="student-welcome-btn">
+                            مشاهده برنامه امروز
+                            <span>←</span>
+                        </a>
+
+                    </div>
+
+
+                    <div class="student-welcome-art">
+
+                        <div class="student-art-circle art-circle-one"></div>
+
+                        <div class="student-art-circle art-circle-two"></div>
+
+                        <div class="student-book-illustration">
+                            📚
+                        </div>
+
+                        <span class="student-art-star star-one">✦</span>
+
+                        <span class="student-art-star star-two">✧</span>
+
+                    </div>
+
+                </section>
+
+
+                <!-- STATS -->
+                <section class="student-stats-section">
+
+                    <div class="student-section-heading">
+
+                        <div>
+                            <h2>خلاصه وضعیت تحصیلی</h2>
+                            <p>نگاهی به عملکرد آموزشی تو</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="student-stats-grid">
+
+
+                        <article class="student-stat-card">
+
+                            <div class="student-stat-top">
+
+                                <span class="student-stat-icon stat-grade">
+                                    ★
+                                </span>
+
+                                <span class="student-stat-tag">
+                                    این ترم
+                                </span>
+
+                            </div>
+
+                            <span class="student-stat-label">
+                                معدل کل
+                            </span>
+
+                            <strong class="student-stat-number">
+                                ۱۸٫۷۵
+                            </strong>
+
+                            <span class="student-stat-footer">
+                                عملکرد تحصیلی خوب
+                            </span>
+
+                        </article>
+
+
+                        <article class="student-stat-card">
+
+                            <div class="student-stat-top">
+
+                                <span class="student-stat-icon stat-exam">
+                                    ▤
+                                </span>
+
+                                <span class="student-stat-tag">
+                                    ثبت شده
+                                </span>
+
+                            </div>
+
+                            <span class="student-stat-label">
+                                نمرات ثبت‌شده
+                            </span>
+
+                            <strong class="student-stat-number">
+                                ۱۲
+                            </strong>
+
+                            <span class="student-stat-footer">
+                                در درس‌های مختلف
+                            </span>
+
+                        </article>
+
+
+                        <article class="student-stat-card">
+
+                            <div class="student-stat-top">
+
+                                <span class="student-stat-icon stat-homework">
+                                    ✎
+                                </span>
+
+                                <span class="student-stat-tag stat-tag-orange">
+                                    نیازمند بررسی
+                                </span>
+
+                            </div>
+
+                            <span class="student-stat-label">
+                                تکالیف باقی‌مانده
+                            </span>
+
+                            <strong class="student-stat-number">
+                                ۳
+                            </strong>
+
+                            <span class="student-stat-footer">
+                                تکلیف در انتظار انجام
+                            </span>
+
+                        </article>
+
+
+                        <article class="student-stat-card">
+
+                            <div class="student-stat-top">
+
+                                <span class="student-stat-icon stat-attendance">
+                                    ◷
+                                </span>
+
+                                <span class="student-stat-tag">
+                                    وضعیت مناسب
+                                </span>
+
+                            </div>
+
+                            <span class="student-stat-label">
+                                درصد حضور
+                            </span>
+
+                            <strong class="student-stat-number">
+                                ۹۶٪
+                            </strong>
+
+                            <span class="student-stat-footer">
+                                در روزهای آموزشی
+                            </span>
+
+                        </article>
+
+
+                    </div>
+
+                </section>
+
+
+                <!-- MAIN DASHBOARD GRID -->
+                <section class="student-dashboard-grid">
+
+
+                    <!-- TODAY SCHEDULE -->
+                    <article class="student-card today-schedule"
+                             id="schedule">
+
+                        <div class="student-card-heading">
+
+                            <div>
+                                <h3>برنامه کلاس‌های امروز</h3>
+                                <p>کلاس‌های آموزشی تو</p>
+                            </div>
+
+                            <span class="student-card-icon">▦</span>
+
+                        </div>
+
+
+                        <div class="today-schedule-list">
+
+
+                            <div class="today-lesson">
+
+                                <div class="lesson-time">
+                                    <strong>۰۸:۰۰</strong>
+                                    <span>۰۹:۱۵</span>
+                                </div>
+
+                                <div class="lesson-timeline">
+                                    <span></span>
+                                </div>
+
+                                <div class="lesson-details">
+
+                                    <strong>ریاضی</strong>
+
+                                    <span>آقای احمدی</span>
+
+                                    <small>کلاس دهم تجربی</small>
+
+                                </div>
+
+                                <span class="lesson-color lesson-green"></span>
+
+                            </div>
+
+
+                            <div class="today-lesson">
+
+                                <div class="lesson-time">
+                                    <strong>۰۹:۳۰</strong>
+                                    <span>۱۰:۴۵</span>
+                                </div>
+
+                                <div class="lesson-timeline">
+                                    <span></span>
+                                </div>
+
+                                <div class="lesson-details">
+
+                                    <strong>فیزیک</strong>
+
+                                    <span>خانم حسینی</span>
+
+                                    <small>کلاس دهم تجربی</small>
+
+                                </div>
+
+                                <span class="lesson-color lesson-blue"></span>
+
+                            </div>
+
+
+                            <div class="today-lesson">
+
+                                <div class="lesson-time">
+                                    <strong>۱۱:۰۰</strong>
+                                    <span>۱۲:۱۵</span>
+                                </div>
+
+                                <div class="lesson-timeline">
+                                    <span></span>
+                                </div>
+
+                                <div class="lesson-details">
+
+                                    <strong>ادبیات فارسی</strong>
+
+                                    <span>آقای محمدی</span>
+
+                                    <small>کلاس دهم تجربی</small>
+
+                                </div>
+
+                                <span class="lesson-color lesson-purple"></span>
+
+                            </div>
+
+
+                            <div class="today-lesson">
+
+                                <div class="lesson-time">
+                                    <strong>۱۲:۳۰</strong>
+                                    <span>۱۳:۱۵</span>
+                                </div>
+
+                                <div class="lesson-timeline">
+                                    <span></span>
+                                </div>
+
+                                <div class="lesson-details">
+
+                                    <strong>زبان انگلیسی</strong>
+
+                                    <span>خانم کریمی</span>
+
+                                    <small>کلاس دهم تجربی</small>
+
+                                </div>
+
+                                <span class="lesson-color lesson-orange"></span>
+
+                            </div>
+
+
+                        </div>
+
+
+                        <a href="#weekly-schedule" class="student-card-link">
+                            مشاهده برنامه کامل هفتگی ←
+                        </a>
+
+                    </article>
+
+
+                    <!-- AVERAGE -->
+                    <article class="student-card average-card"
+                             id="grades">
+
+                        <div class="student-card-heading">
+
+                            <div>
+                                <h3>وضعیت معدل</h3>
+                                <p>عملکرد تحصیلی این ترم</p>
+                            </div>
+
+                            <span class="student-card-icon">★</span>
+
+                        </div>
+
+
+                        <div class="average-visual">
+
+                            <div class="average-circle">
+
+                                <div class="average-circle-inner">
+
+                                    <strong>۱۸٫۷۵</strong>
+
+                                    <span>معدل کل</span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="average-message">
+
+                            <span>✦</span>
+
+                            <div>
+                                <strong>آفرین! عملکرد خوبی داری.</strong>
+
+                                <p>
+                                    با همین روند به مسیر موفقیت ادامه بده.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <a href="#grade-table" class="student-card-link">
+                            مشاهده کارنامه ←
+                        </a>
+
+                    </article>
+
+
+                </section>
+
+
+                <!-- GRADE TABLE -->
+                <section class="student-card student-grades-card"
+                         id="grade-table">
+
+                    <div class="student-card-heading">
+
+                        <div>
+                            <h3>آخرین نمرات</h3>
+                            <p>آخرین نتایج ثبت‌شده در کارنامه</p>
+                        </div>
+
+                        <a href="#grades" class="student-card-link">
+                            مشاهده کارنامه کامل ←
+                        </a>
+
+                    </div>
+
+
+                    <div class="student-table-wrapper">
+
+                        <table class="student-table">
+
+                            <thead>
+
+                                <tr>
+                                    <th>نام درس</th>
+                                    <th>نام دبیر</th>
+                                    <th>نوع آزمون</th>
+                                    <th>نمره</th>
+                                    <th>وضعیت</th>
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody>
+
+                                <tr>
+
+                                    <td><strong>ریاضی</strong></td>
+
+                                    <td>آقای احمدی</td>
+
+                                    <td>آزمون کلاسی</td>
+
+                                    <td>
+                                        <strong class="grade-value">۱۹</strong>
+                                    </td>
+
+                                    <td>
+                                        <span class="grade-status grade-good">
+                                            عالی
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td><strong>فیزیک</strong></td>
+
+                                    <td>خانم حسینی</td>
+
+                                    <td>آزمون ماهانه</td>
+
+                                    <td>
+                                        <strong class="grade-value">۱۸</strong>
+                                    </td>
+
+                                    <td>
+                                        <span class="grade-status grade-good">
+                                            خوب
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td><strong>ادبیات فارسی</strong></td>
+
+                                    <td>آقای محمدی</td>
+
+                                    <td>فعالیت کلاسی</td>
+
+                                    <td>
+                                        <strong class="grade-value">۲۰</strong>
+                                    </td>
+
+                                    <td>
+                                        <span class="grade-status grade-excellent">
+                                            عالی
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td><strong>زبان انگلیسی</strong></td>
+
+                                    <td>خانم کریمی</td>
+
+                                    <td>آزمون کتبی</td>
+
+                                    <td>
+                                        <strong class="grade-value">۱۷</strong>
+                                    </td>
+
+                                    <td>
+                                        <span class="grade-status grade-good">
+                                            خوب
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+
+                <!-- HOMEWORK AND ATTENDANCE -->
+                <section class="student-bottom-grid">
+
+
+                    <!-- HOMEWORK -->
+                    <article class="student-card homework-card"
+                             id="homework">
+
+                        <div class="student-card-heading">
+
+                            <div>
+                                <h3>تکالیف من</h3>
+                                <p>تکالیف جدید و در انتظار انجام</p>
+                            </div>
+
+                            <span class="student-card-icon">✎</span>
+
+                        </div>
+
+
+                        <div class="homework-list">
+
+
+                            <div class="homework-item">
+
+                                <span class="homework-icon homework-math">
+                                    ∑
+                                </span>
+
+                                <div class="homework-info">
+
+                                    <strong>تمرین‌های فصل سوم ریاضی</strong>
+
+                                    <span>دبیر: آقای احمدی</span>
+
+                                    <small>مهلت تحویل: ۱۰ آذر</small>
+
+                                </div>
+
+                                <span class="homework-status homework-pending">
+                                    در انتظار
+                                </span>
+
+                            </div>
+
+
+                            <div class="homework-item">
+
+                                <span class="homework-icon homework-physics">
+                                    ⚛
+                                </span>
+
+                                <div class="homework-info">
+
+                                    <strong>تحقیق درباره انرژی</strong>
+
+                                    <span>دبیر: خانم حسینی</span>
+
+                                    <small>مهلت تحویل: ۱۲ آذر</small>
+
+                                </div>
+
+                                <span class="homework-status homework-pending">
+                                    در انتظار
+                                </span>
+
+                            </div>
+
+
+                            <div class="homework-item">
+
+                                <span class="homework-icon homework-literature">
+                                    ✎
+                                </span>
+
+                                <div class="homework-info">
+
+                                    <strong>خلاصه درس پنجم</strong>
+
+                                    <span>دبیر: آقای محمدی</span>
+
+                                    <small>مهلت تحویل: ۸ آذر</small>
+
+                                </div>
+
+                                <span class="homework-status homework-done">
+                                    انجام‌شده
+                                </span>
+
+                            </div>
+
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ATTENDANCE -->
+                    <article class="student-card student-attendance-card"
+                             id="attendance">
+
+                        <div class="student-card-heading">
+
+                            <div>
+                                <h3>وضعیت حضور و غیاب</h3>
+                                <p>گزارش عملکرد حضور در مدرسه</p>
+                            </div>
+
+                            <span class="student-card-icon">◷</span>
+
+                        </div>
+
+
+                        <div class="attendance-percentage">
+
+                            <strong>۹۶٪</strong>
+
+                            <span>درصد حضور در این ترم</span>
+
+                        </div>
+
+
+                        <div class="attendance-progress">
+                            <span></span>
+                        </div>
+
+
+                        <div class="attendance-details">
+
+                            <div>
+                                <span class="attendance-dot present-dot"></span>
+                                <span>روزهای حضور</span>
+                                <strong>۷۲ روز</strong>
+                            </div>
+
+
+                            <div>
+                                <span class="attendance-dot absent-dot"></span>
+                                <span>روزهای غیبت</span>
+                                <strong>۲ روز</strong>
+                            </div>
+
+
+                            <div>
+                                <span class="attendance-dot late-dot"></span>
+                                <span>تأخیر</span>
+                                <strong>۱ روز</strong>
+                            </div>
+
+                        </div>
+
+
+                        <div class="attendance-note">
+                            وضعیت حضور تو مناسب است. همین‌طور ادامه بده!
+                        </div>
+
+                    </article>
+
+
+                </section>
+
+
+                <!-- ANNOUNCEMENTS -->
+                <section class="student-card student-announcements"
+                         id="announcements">
+
+                    <div class="student-card-heading">
+
+                        <div>
+                            <h3>اطلاعیه‌های مدرسه</h3>
+                            <p>آخرین اخبار و رویدادهای آموزشی</p>
+                        </div>
+
+                        <span class="student-card-icon">✉</span>
+
+                    </div>
+
+
+                    <div class="student-announcement-list">
+
+
+                        <article class="student-announcement-item">
+
+                            <span class="student-announcement-icon announcement-test">
+                                ▤
+                            </span>
+
+                            <div>
+
+                                <strong>برنامه آزمون‌های میان‌ترم</strong>
+
+                                <p>
+                                    برنامه آزمون‌های میان‌ترم در سامانه قرار گرفت.
+                                    برای مشاهده جزئیات به بخش برنامه آزمون‌ها مراجعه کنید.
+                                </p>
+
+                                <small>امروز | امور آموزشی</small>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="student-announcement-item">
+
+                            <span class="student-announcement-icon announcement-event">
+                                ★
+                            </span>
+
+                            <div>
+
+                                <strong>مسابقات فرهنگی و هنری</strong>
+
+                                <p>
+                                    دانش‌آموزان علاقه‌مند می‌توانند
+                                    در مسابقات فرهنگی مدرسه شرکت کنند.
+                                </p>
+
+                                <small>دیروز | معاونت پرورشی</small>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="student-announcement-item">
+
+                            <span class="student-announcement-icon announcement-school">
+                                ▣
+                            </span>
+
+                            <div>
+
+                                <strong>جلسه اولیا و مربیان</strong>
+
+                                <p>
+                                    جلسه اولیا و مربیان هفته آینده برگزار خواهد شد.
+                                </p>
+
+                                <small>۲ روز پیش | مدیریت مدرسه</small>
+
+                            </div>
+
+                        </article>
+
+
+                    </div>
+
+                </section>
+
+
+                <!-- PROFILE -->
+                <section class="student-card student-profile-card"
+                         id="profile">
+
+                    <div class="student-card-heading">
+
+                        <div>
+                            <h3>اطلاعات دانش‌آموزی</h3>
+                            <p>مشخصات ثبت‌شده در سامانه</p>
+                        </div>
+
+                        <span class="student-card-icon">♙</span>
+
+                    </div>
+
+
+                    <div class="student-profile-grid">
+
+                        <div class="student-profile-field">
+                            <span>نام و نام خانوادگی</span>
+                            <strong>علی محمدی</strong>
+                        </div>
+
+                        <div class="student-profile-field">
+                            <span>کد دانش‌آموزی</span>
+                            <strong>۱۴۰۵۰۰۱</strong>
+                        </div>
+
+                        <div class="student-profile-field">
+                            <span>پایه تحصیلی</span>
+                            <strong>دهم تجربی</strong>
+                        </div>
+
+                        <div class="student-profile-field">
+                            <span>نام مدرسه</span>
+                            <strong>مدرسه سبز</strong>
+                        </div>
+
+                        <div class="student-profile-field">
+                            <span>سال تحصیلی</span>
+                            <strong>۱۴۰۵ - ۱۴۰۶</strong>
+                        </div>
+
+                        <div class="student-profile-field">
+                            <span>وضعیت تحصیلی</span>
+                            <strong class="profile-active">فعال</strong>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- WEEKLY SCHEDULE -->
+                <section class="student-card weekly-schedule-card"
+                         id="weekly-schedule">
+
+                    <div class="student-card-heading">
+
+                        <div>
+                            <h3>برنامه هفتگی کلاس‌ها</h3>
+                            <p>برنامه نمونه کلاس‌های پایه دهم تجربی</p>
+                        </div>
+
+                        <span class="student-card-icon">▦</span>
+
+                    </div>
+
+
+                    <div class="weekly-table-wrapper">
+
+                        <table class="weekly-table">
+
+                            <thead>
+                                <tr>
+                                    <th>ساعت</th>
+                                    <th>شنبه</th>
+                                    <th>یکشنبه</th>
+                                    <th>دوشنبه</th>
+                                    <th>سه‌شنبه</th>
+                                    <th>چهارشنبه</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>۰۸:۰۰</td>
+                                    <td>ریاضی</td>
+                                    <td>فیزیک</td>
+                                    <td>شیمی</td>
+                                    <td>زیست</td>
+                                    <td>ادبیات</td>
+                                </tr>
+
+                                <tr>
+                                    <td>۰۹:۳۰</td>
+                                    <td>فیزیک</td>
+                                    <td>زیست</td>
+                                    <td>ریاضی</td>
+                                    <td>عربی</td>
+                                    <td>زبان</td>
+                                </tr>
+
+                                <tr>
+                                    <td>۱۱:۰۰</td>
+                                    <td>ادبیات</td>
+                                    <td>شیمی</td>
+                                    <td>زبان</td>
+                                    <td>ریاضی</td>
+                                    <td>دینی</td>
+                                </tr>
+
+                                <tr>
+                                    <td>۱۲:۳۰</td>
+                                    <td>زبان</td>
+                                    <td>عربی</td>
+                                    <td>دینی</td>
+                                    <td>ورزش</td>
+                                    <td>آزمایشگاه</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+
+                <!-- FOOTER -->
+                <footer class="student-footer">
+
+                    <p>
+                        © تمامی حقوق سامانه مدرسه سبز محفوظ است.
+                    </p>
+
+                    <span>
+                        نسخه نمایشی پنل دانش‌آموزی
+                    </span>
+
+                </footer>
+
+
+            </main>
+
+        </div>
+
+    </div>
 
 </body>
 </html>
