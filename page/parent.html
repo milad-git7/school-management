@@ -4,25 +4,533 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>عنوان صفحه | مدرسه سبز</title>
+    <meta name="description" content="پنل والدین سامانه مدیریت مدرسه">
+    <title>پنل والدین | سامانه مدیریت مدرسه</title>
 
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/page/parent.css">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
 </head>
+<body class="parent-page">
 
-<body>
+    <!-- کنترل منوی موبایل -->
+    <input type="checkbox" id="parent-sidebar-toggle" class="parent-sidebar-toggle">
+    <label for="parent-sidebar-toggle" class="parent-sidebar-overlay"></label>
 
-    <main class="container">
-        <section class="setup-message">
-            <h1>مدرسه سبز</h1>
-            <p>این صفحه در حال آماده‌سازی است.</p>
+    <div class="parent-layout">
 
-            <a href="../index.html" class="btn btn-primary">
-                بازگشت به صفحه اصلی
-            </a>
-        </section>
-    </main>
+        <!-- Sidebar -->
+        <aside class="parent-sidebar">
+            <div class="parent-sidebar-header">
+                <div class="parent-brand-icon">م</div>
+                <div>
+                    <h2>مدرسه هوشمند</h2>
+                    <span>سامانه مدیریت مدرسه</span>
+                </div>
+            </div>
+
+            <div class="parent-user-card">
+                <div class="parent-avatar">م</div>
+                <div>
+                    <strong>محمد محمدی</strong>
+                    <span>پنل والدین</span>
+                </div>
+            </div>
+
+            <nav class="parent-navigation">
+                <span class="parent-nav-title">منوی اصلی</span>
+
+                <a href="#dashboard" class="parent-nav-link active">
+                    <span class="parent-nav-icon">⌂</span>
+                    داشبورد
+                </a>
+
+                <a href="#child-info" class="parent-nav-link">
+                    <span class="parent-nav-icon">♙</span>
+                    اطلاعات فرزند
+                </a>
+
+                <a href="#grades" class="parent-nav-link">
+                    <span class="parent-nav-icon">▤</span>
+                    نمرات و کارنامه
+                </a>
+
+                <a href="#attendance" class="parent-nav-link">
+                    <span class="parent-nav-icon">◷</span>
+                    حضور و غیاب
+                </a>
+
+                <a href="#schedule" class="parent-nav-link">
+                    <span class="parent-nav-icon">▦</span>
+                    برنامه هفتگی
+                </a>
+
+                <a href="#homework" class="parent-nav-link">
+                    <span class="parent-nav-icon">✎</span>
+                    تکالیف
+                </a>
+
+                <a href="#announcements" class="parent-nav-link">
+                    <span class="parent-nav-icon">♧</span>
+                    اطلاعیه‌ها
+                </a>
+
+                <a href="#reports" class="parent-nav-link">
+                    <span class="parent-nav-icon">▥</span>
+                    گزارش آموزشی
+                </a>
+
+                <a href="#profile" class="parent-nav-link">
+                    <span class="parent-nav-icon">⚙</span>
+                    پروفایل والدین
+                </a>
+            </nav>
+
+            <div class="parent-sidebar-footer">
+                <a href="login.html" class="parent-logout-link">
+                    <span>⇥</span>
+                    خروج از حساب
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="parent-main">
+
+            <!-- Header -->
+            <header class="parent-header">
+                <div class="parent-header-right">
+                    <label for="parent-sidebar-toggle" class="parent-menu-button">
+                        ☰
+                    </label>
+
+                    <div>
+                        <h1>پنل والدین</h1>
+                        <p>پیگیری وضعیت تحصیلی فرزند شما</p>
+                    </div>
+                </div>
+
+                <div class="parent-header-left">
+                    <a href="#announcements" class="parent-notification-button" aria-label="اطلاعیه‌ها">
+                        ♧
+                        <span></span>
+                    </a>
+
+                    <div class="parent-header-profile">
+                        <div class="parent-avatar small">م</div>
+                        <div>
+                            <strong>محمد محمدی</strong>
+                            <span>والد دانش‌آموز</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard -->
+            <section class="parent-content" id="dashboard">
+
+                <!-- Welcome -->
+                <div class="parent-welcome">
+                    <div>
+                        <span class="parent-welcome-label">سامانه ارتباط خانه و مدرسه</span>
+                        <h2>سلام، آقای محمدی!</h2>
+                        <p>
+                            از طریق این پنل می‌توانید وضعیت آموزشی و فعالیت‌های فرزندتان
+                            را به‌راحتی دنبال کنید.
+                        </p>
+                    </div>
+
+                    <div class="parent-welcome-icon">♧</div>
+                </div>
+
+                <!-- Child Summary -->
+                <section class="parent-child-summary" id="child-info">
+                    <div class="parent-child-avatar">ع</div>
+
+                    <div class="parent-child-details">
+                        <span>اطلاعات دانش‌آموز</span>
+                        <h2>علی محمدی</h2>
+                        <p>پایه دهم تجربی | کلاس ۱۰۱</p>
+                    </div>
+
+                    <div class="parent-child-code">
+                        <span>شماره دانش‌آموزی</span>
+                        <strong>۱۴۰۵۱۰۲۵</strong>
+                    </div>
+
+                    <a href="#profile" class="parent-outline-button">
+                        مشاهده اطلاعات
+                    </a>
+                </section>
+
+                <!-- Statistics -->
+                <div class="parent-section-heading">
+                    <div>
+                        <h2>خلاصه وضعیت تحصیلی</h2>
+                        <p>آخرین وضعیت ثبت‌شده برای فرزند شما</p>
+                    </div>
+                    <span class="parent-period">سال تحصیلی ۱۴۰۵ - ۱۴۰۶</span>
+                </div>
+
+                <div class="parent-stats-grid">
+                    <article class="parent-stat-card">
+                        <div class="parent-stat-top">
+                            <span class="parent-stat-icon green">▤</span>
+                            <span class="parent-stat-label">معدل کل</span>
+                        </div>
+                        <strong class="parent-stat-value">۱۸٫۷۵</strong>
+                        <span class="parent-stat-description">از ۲۰ نمره</span>
+                    </article>
+
+                    <article class="parent-stat-card">
+                        <div class="parent-stat-top">
+                            <span class="parent-stat-icon lime">◷</span>
+                            <span class="parent-stat-label">حضور در کلاس</span>
+                        </div>
+                        <strong class="parent-stat-value">۹۶٪</strong>
+                        <span class="parent-stat-description">عملکرد مناسب</span>
+                    </article>
+
+                    <article class="parent-stat-card">
+                        <div class="parent-stat-top">
+                            <span class="parent-stat-icon orange">!</span>
+                            <span class="parent-stat-label">غیبت‌ها</span>
+                        </div>
+                        <strong class="parent-stat-value">۲ روز</strong>
+                        <span class="parent-stat-description">در ماه جاری</span>
+                    </article>
+
+                    <article class="parent-stat-card">
+                        <div class="parent-stat-top">
+                            <span class="parent-stat-icon blue">✎</span>
+                            <span class="parent-stat-label">تکالیف باقی‌مانده</span>
+                        </div>
+                        <strong class="parent-stat-value">۳ مورد</strong>
+                        <span class="parent-stat-description">نیازمند پیگیری</span>
+                    </article>
+                </div>
+
+                <!-- Grades and Attendance -->
+                <div class="parent-two-column">
+
+                    <section class="parent-panel" id="grades">
+                        <div class="parent-panel-heading">
+                            <div>
+                                <h2>آخرین نمرات</h2>
+                                <p>نتایج آخرین آزمون‌های فرزند شما</p>
+                            </div>
+                            <a href="#reports">گزارش کامل</a>
+                        </div>
+
+                        <div class="parent-table-wrapper">
+                            <table class="parent-table">
+                                <thead>
+                                    <tr>
+                                        <th>درس</th>
+                                        <th>نمره</th>
+                                        <th>وضعیت</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>زیست‌شناسی</td>
+                                        <td>۱۹٫۵</td>
+                                        <td><span class="parent-status good">عالی</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>ریاضی</td>
+                                        <td>۱۸</td>
+                                        <td><span class="parent-status good">خوب</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>شیمی</td>
+                                        <td>۱۷٫۵</td>
+                                        <td><span class="parent-status average">متوسط</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>فیزیک</td>
+                                        <td>۱۹</td>
+                                        <td><span class="parent-status good">عالی</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>ادبیات</td>
+                                        <td>۱۸٫۷۵</td>
+                                        <td><span class="parent-status good">خوب</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <section class="parent-panel" id="attendance">
+                        <div class="parent-panel-heading">
+                            <div>
+                                <h2>وضعیت حضور و غیاب</h2>
+                                <p>آمار حضور دانش‌آموز در ماه جاری</p>
+                            </div>
+                        </div>
+
+                        <div class="parent-attendance-score">
+                            <div class="parent-attendance-circle">
+                                <strong>۹۶٪</strong>
+                                <span>حضور</span>
+                            </div>
+                        </div>
+
+                        <div class="parent-attendance-list">
+                            <div>
+                                <span><i class="attendance-dot present"></i> روزهای حضور</span>
+                                <strong>۲۴ روز</strong>
+                            </div>
+                            <div>
+                                <span><i class="attendance-dot absent"></i> روزهای غیبت</span>
+                                <strong>۲ روز</strong>
+                            </div>
+                            <div>
+                                <span><i class="attendance-dot late"></i> تأخیر</span>
+                                <strong>۱ مورد</strong>
+                            </div>
+                        </div>
+                    </section>
+
+                </div>
+
+                <!-- Homework and Announcements -->
+                <div class="parent-two-column">
+
+                    <section class="parent-panel" id="homework">
+                        <div class="parent-panel-heading">
+                            <div>
+                                <h2>تکالیف و فعالیت‌ها</h2>
+                                <p>تکالیفی که نیاز به پیگیری دارند</p>
+                            </div>
+                            <span class="parent-count-badge">۳ تکلیف</span>
+                        </div>
+
+                        <div class="parent-task-list">
+                            <article class="parent-task-item">
+                                <div class="parent-task-icon">✎</div>
+                                <div class="parent-task-content">
+                                    <strong>حل تمرین فصل سوم</strong>
+                                    <span>ریاضی | دبیر: آقای احمدی</span>
+                                    <small>مهلت تحویل: ۲ آذر</small>
+                                </div>
+                                <span class="parent-status pending">در انتظار</span>
+                            </article>
+
+                            <article class="parent-task-item">
+                                <div class="parent-task-icon">✎</div>
+                                <div class="parent-task-content">
+                                    <strong>تحقیق درباره سلول</strong>
+                                    <span>زیست‌شناسی | خانم رضایی</span>
+                                    <small>مهلت تحویل: ۴ آذر</small>
+                                </div>
+                                <span class="parent-status pending">در انتظار</span>
+                            </article>
+
+                            <article class="parent-task-item">
+                                <div class="parent-task-icon">✎</div>
+                                <div class="parent-task-content">
+                                    <strong>تمرین‌های صفحه ۴۲</strong>
+                                    <span>فیزیک | آقای کریمی</span>
+                                    <small>مهلت تحویل: ۵ آذر</small>
+                                </div>
+                                <span class="parent-status submitted">تحویل شده</span>
+                            </article>
+                        </div>
+                    </section>
+
+                    <section class="parent-panel" id="announcements">
+                        <div class="parent-panel-heading">
+                            <div>
+                                <h2>اطلاعیه‌های مدرسه</h2>
+                                <p>آخرین اخبار و اطلاع‌رسانی‌ها</p>
+                            </div>
+                            <span class="parent-new-label">جدید</span>
+                        </div>
+
+                        <div class="parent-announcement-list">
+                            <article class="parent-announcement">
+                                <span class="parent-announcement-marker"></span>
+                                <div>
+                                    <strong>برگزاری آزمون میان‌ترم</strong>
+                                    <p>برنامه آزمون‌های میان‌ترم در سامانه قرار گرفت.</p>
+                                    <small>۲۸ آبان ۱۴۰۵</small>
+                                </div>
+                            </article>
+
+                            <article class="parent-announcement">
+                                <span class="parent-announcement-marker"></span>
+                                <div>
+                                    <strong>جلسه اولیا و مربیان</strong>
+                                    <p>جلسه اولیا و مربیان روز دوشنبه برگزار می‌شود.</p>
+                                    <small>۲۶ آبان ۱۴۰۵</small>
+                                </div>
+                            </article>
+
+                            <article class="parent-announcement">
+                                <span class="parent-announcement-marker"></span>
+                                <div>
+                                    <strong>تغییر برنامه کلاس‌ها</strong>
+                                    <p>برنامه هفتگی کلاس‌ها به‌روزرسانی شده است.</p>
+                                    <small>۲۴ آبان ۱۴۰۵</small>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+
+                </div>
+
+                <!-- Weekly Schedule -->
+                <section class="parent-panel parent-schedule-panel" id="schedule">
+                    <div class="parent-panel-heading">
+                        <div>
+                            <h2>برنامه هفتگی فرزند</h2>
+                            <p>برنامه کلاس‌های آموزشی پایه دهم تجربی</p>
+                        </div>
+                    </div>
+
+                    <div class="parent-table-wrapper">
+                        <table class="parent-table parent-schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>روز</th>
+                                    <th>زنگ اول</th>
+                                    <th>زنگ دوم</th>
+                                    <th>زنگ سوم</th>
+                                    <th>زنگ چهارم</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>شنبه</td>
+                                    <td>زیست‌شناسی</td>
+                                    <td>ریاضی</td>
+                                    <td>ادبیات</td>
+                                    <td>فیزیک</td>
+                                </tr>
+                                <tr>
+                                    <td>یکشنبه</td>
+                                    <td>شیمی</td>
+                                    <td>زیست‌شناسی</td>
+                                    <td>زبان</td>
+                                    <td>دینی</td>
+                                </tr>
+                                <tr>
+                                    <td>دوشنبه</td>
+                                    <td>ریاضی</td>
+                                    <td>فیزیک</td>
+                                    <td>شیمی</td>
+                                    <td>ورزش</td>
+                                </tr>
+                                <tr>
+                                    <td>سه‌شنبه</td>
+                                    <td>ادبیات</td>
+                                    <td>زیست‌شناسی</td>
+                                    <td>عربی</td>
+                                    <td>ریاضی</td>
+                                </tr>
+                                <tr>
+                                    <td>چهارشنبه</td>
+                                    <td>فیزیک</td>
+                                    <td>شیمی</td>
+                                    <td>زبان</td>
+                                    <td>آزمایشگاه</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Educational Report -->
+                <section class="parent-panel parent-report-panel" id="reports">
+                    <div class="parent-panel-heading">
+                        <div>
+                            <h2>گزارش وضعیت آموزشی</h2>
+                            <p>جمع‌بندی عملکرد تحصیلی دانش‌آموز</p>
+                        </div>
+                    </div>
+
+                    <div class="parent-report-grid">
+                        <div class="parent-report-item">
+                            <span>عملکرد درسی</span>
+                            <strong>بسیار خوب</strong>
+                            <div class="parent-progress">
+                                <span style="width: 94%"></span>
+                            </div>
+                        </div>
+
+                        <div class="parent-report-item">
+                            <span>مشارکت در کلاس</span>
+                            <strong>خوب</strong>
+                            <div class="parent-progress">
+                                <span style="width: 85%"></span>
+                            </div>
+                        </div>
+
+                        <div class="parent-report-item">
+                            <span>انجام تکالیف</span>
+                            <strong>خوب</strong>
+                            <div class="parent-progress">
+                                <span style="width: 80%"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="parent-report-note">
+                        این گزارش نمونه و نمایشی است و برای نمایش بخش گزارش آموزشی طراحی شده است.
+                    </p>
+                </section>
+
+                <!-- Parent Profile -->
+                <section class="parent-panel parent-profile-panel" id="profile">
+                    <div class="parent-panel-heading">
+                        <div>
+                            <h2>اطلاعات والدین</h2>
+                            <p>اطلاعات حساب کاربری والد دانش‌آموز</p>
+                        </div>
+                        <span class="parent-profile-badge">حساب فعال</span>
+                    </div>
+
+                    <div class="parent-profile-grid">
+                        <div>
+                            <span>نام و نام خانوادگی</span>
+                            <strong>محمد محمدی</strong>
+                        </div>
+                        <div>
+                            <span>نسبت با دانش‌آموز</span>
+                            <strong>پدر</strong>
+                        </div>
+                        <div>
+                            <span>شماره تماس</span>
+                            <strong>۰۹۱۲۱۲۳۴۵۶۷</strong>
+                        </div>
+                        <div>
+                            <span>نام دانش‌آموز</span>
+                            <strong>علی محمدی</strong>
+                        </div>
+                        <div>
+                            <span>پست الکترونیکی</span>
+                            <strong>mohammadi@example.com</strong>
+                        </div>
+                        <div>
+                            <span>وضعیت حساب</span>
+                            <strong class="parent-account-active">فعال</strong>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Footer -->
+                <footer class="parent-footer">
+                    <p>© تمامی حقوق برای سامانه مدیریت مدرسه محفوظ است.</p>
+                    <span>نسخه نمایشی پروژه دانشگاهی</span>
+                </footer>
+
+            </section>
+        </main>
+    </div>
 
 </body>
 </html>
+
