@@ -1,28 +1,1046 @@
 
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>عنوان صفحه | مدرسه سبز</title>
+    <meta name="description" content="پنل مدیریت مدرسه سبز">
+
+    <meta name="theme-color" content="#14532d">
+
+    <title>داشبورد مدیریت | مدرسه سبز</title>
 
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/page/admin.css">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
 </head>
 
-<body>
+<body class="admin-body">
 
-    <main class="container">
-        <section class="setup-message">
-            <h1>مدرسه سبز</h1>
-            <p>این صفحه در حال آماده‌سازی است.</p>
+    <!-- Mobile Menu Toggle -->
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle">
 
-            <a href="../index.html" class="btn btn-primary">
-                بازگشت به صفحه اصلی
-            </a>
-        </section>
-    </main>
+    <label for="sidebar-toggle" class="sidebar-overlay"></label>
+
+
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="admin-sidebar">
+
+            <div class="sidebar-header">
+
+                <a href="../index.html" class="brand">
+
+                    <span class="brand-icon">م</span>
+
+                    <span class="brand-text">
+                        <strong>مدرسه سبز</strong>
+                        <small>سامانه مدیریت آموزشی</small>
+                    </span>
+
+                </a>
+
+                <label for="sidebar-toggle" class="sidebar-close">
+                    ×
+                </label>
+
+            </div>
+
+
+            <div class="sidebar-profile">
+
+                <div class="profile-avatar">
+                    م
+                </div>
+
+                <div class="profile-info">
+
+                    <strong>مدیر مدرسه</strong>
+
+                    <span>مدیریت کل سامانه</span>
+
+                </div>
+
+                <span class="profile-status"></span>
+
+            </div>
+
+
+            <nav class="sidebar-nav">
+
+                <span class="sidebar-section-title">
+                    منوی اصلی
+                </span>
+
+                <a href="admin.html" class="sidebar-link active">
+
+                    <span class="menu-icon">▦</span>
+
+                    <span>داشبورد</span>
+
+                    <span class="menu-indicator"></span>
+
+                </a>
+
+
+                <a href="#students" class="sidebar-link">
+
+                    <span class="menu-icon">♙</span>
+
+                    <span>مدیریت دانش‌آموزان</span>
+
+                </a>
+
+
+                <a href="#teachers" class="sidebar-link">
+
+                    <span class="menu-icon">♧</span>
+
+                    <span>مدیریت معلمان</span>
+
+                </a>
+
+
+                <a href="#classes" class="sidebar-link">
+
+                    <span class="menu-icon">▤</span>
+
+                    <span>کلاس‌ها و پایه‌ها</span>
+
+                </a>
+
+
+                <a href="#attendance" class="sidebar-link">
+
+                    <span class="menu-icon">◷</span>
+
+                    <span>حضور و غیاب</span>
+
+                </a>
+
+
+                <a href="#announcements" class="sidebar-link">
+
+                    <span class="menu-icon">✉</span>
+
+                    <span>اطلاعیه‌ها</span>
+
+                </a>
+
+
+                <a href="#reports" class="sidebar-link">
+
+                    <span class="menu-icon">▥</span>
+
+                    <span>گزارش‌های آموزشی</span>
+
+                </a>
+
+
+                <span class="sidebar-section-title sidebar-section-second">
+                    سایر امکانات
+                </span>
+
+
+                <a href="#settings" class="sidebar-link">
+
+                    <span class="menu-icon">⚙</span>
+
+                    <span>تنظیمات</span>
+
+                </a>
+
+            </nav>
+
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-help">
+
+                    <div class="help-icon">?</div>
+
+                    <strong>نیاز به راهنمایی دارید؟</strong>
+
+                    <p>
+                        برای آشنایی با امکانات سامانه
+                        از راهنمای کاربری استفاده کنید.
+                    </p>
+
+                    <a href="#help">راهنمای سامانه ←</a>
+
+                </div>
+
+
+                <a href="../index.html" class="sidebar-exit">
+
+                    <span>↩</span>
+
+                    بازگشت به صفحه اصلی
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN AREA -->
+        <div class="admin-main">
+
+
+            <!-- TOPBAR -->
+            <header class="admin-topbar">
+
+                <div class="topbar-right">
+
+                    <label for="sidebar-toggle" class="mobile-menu-btn">
+                        ☰
+                    </label>
+
+                    <div class="page-title">
+
+                        <h1>داشبورد مدیریت</h1>
+
+                        <p>خوش آمدید! وضعیت کلی مدرسه را بررسی کنید.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="topbar-left">
+
+                    <div class="topbar-date">
+                        <span>◷</span>
+                        <span>شنبه، ۸ آذر ۱۴۰۵</span>
+                    </div>
+
+
+                    <a href="#announcements" class="notification-btn"
+                       aria-label="مشاهده اطلاعیه‌ها">
+
+                        ♧
+
+                        <span class="notification-dot"></span>
+
+                    </a>
+
+
+                    <div class="topbar-user">
+
+                        <div class="topbar-avatar">م</div>
+
+                        <div class="topbar-user-info">
+
+                            <strong>مدیر مدرسه</strong>
+
+                            <span>مدیر کل</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- CONTENT -->
+            <main class="admin-content">
+
+
+                <!-- WELCOME -->
+                <section class="welcome-banner">
+
+                    <div class="welcome-content">
+
+                        <span>پنل مدیریت مدرسه سبز</span>
+
+                        <h2>
+                            روز بخیر، مدیر عزیز!
+                        </h2>
+
+                        <p>
+                            در این بخش می‌توانید وضعیت آموزشی،
+                            عملکرد مدرسه و فعالیت‌های روزانه را
+                            مدیریت و بررسی کنید.
+                        </p>
+
+                        <a href="#students" class="welcome-btn">
+                            مشاهده دانش‌آموزان
+                            <span>←</span>
+                        </a>
+
+                    </div>
+
+
+                    <div class="welcome-decoration">
+
+                        <div class="welcome-circle circle-one"></div>
+
+                        <div class="welcome-circle circle-two"></div>
+
+                        <div class="welcome-icon">⌂</div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- STATISTICS -->
+                <section class="statistics-section">
+
+                    <div class="content-heading">
+
+                        <div>
+                            <h2>آمار کلی مدرسه</h2>
+                            <p>نمای کلی وضعیت مجموعه آموزشی</p>
+                        </div>
+
+                        <span class="update-label">
+                            آخرین به‌روزرسانی: امروز
+                        </span>
+
+                    </div>
+
+
+                    <div class="statistics-grid">
+
+
+                        <article class="stat-card">
+
+                            <div class="stat-card-top">
+
+                                <div class="stat-card-icon icon-green">
+                                    ♙
+                                </div>
+
+                                <span class="stat-trend">
+                                    +۸٪
+                                </span>
+
+                            </div>
+
+                            <span class="stat-card-label">
+                                تعداد دانش‌آموزان
+                            </span>
+
+                            <strong class="stat-card-number">
+                                ۱٬۲۴۰
+                            </strong>
+
+                            <span class="stat-card-footer">
+                                در تمام پایه‌های تحصیلی
+                            </span>
+
+                        </article>
+
+
+                        <article class="stat-card">
+
+                            <div class="stat-card-top">
+
+                                <div class="stat-card-icon icon-blue">
+                                    ♧
+                                </div>
+
+                                <span class="stat-trend">
+                                    +۴٪
+                                </span>
+
+                            </div>
+
+                            <span class="stat-card-label">
+                                تعداد معلمان
+                            </span>
+
+                            <strong class="stat-card-number">
+                                ۶۸
+                            </strong>
+
+                            <span class="stat-card-footer">
+                                کادر آموزشی مدرسه
+                            </span>
+
+                        </article>
+
+
+                        <article class="stat-card">
+
+                            <div class="stat-card-top">
+
+                                <div class="stat-card-icon icon-purple">
+                                    ▤
+                                </div>
+
+                                <span class="stat-neutral">
+                                    ثابت
+                                </span>
+
+                            </div>
+
+                            <span class="stat-card-label">
+                                تعداد کلاس‌ها
+                            </span>
+
+                            <strong class="stat-card-number">
+                                ۳۲
+                            </strong>
+
+                            <span class="stat-card-footer">
+                                کلاس‌های فعال مدرسه
+                            </span>
+
+                        </article>
+
+
+                        <article class="stat-card">
+
+                            <div class="stat-card-top">
+
+                                <div class="stat-card-icon icon-orange">
+                                    ◷
+                                </div>
+
+                                <span class="stat-trend">
+                                    +۲٪
+                                </span>
+
+                            </div>
+
+                            <span class="stat-card-label">
+                                حضور امروز
+                            </span>
+
+                            <strong class="stat-card-number">
+                                ۹۲٪
+                            </strong>
+
+                            <span class="stat-card-footer">
+                                میانگین حضور دانش‌آموزان
+                            </span>
+
+                        </article>
+
+
+                    </div>
+
+                </section>
+
+
+                <!-- CHARTS -->
+                <section class="dashboard-grid" id="reports">
+
+
+                    <!-- Attendance Chart -->
+                    <article class="dashboard-card attendance-chart-card">
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>وضعیت حضور و غیاب</h3>
+                                <p>آمار هفتگی حضور دانش‌آموزان</p>
+                            </div>
+
+                            <span class="chart-period">
+                                این هفته
+                            </span>
+
+                        </div>
+
+
+                        <div class="chart-summary">
+
+                            <div>
+                                <strong>۹۲٪</strong>
+                                <span>میانگین حضور</span>
+                            </div>
+
+                            <span class="chart-legend">
+                                <i></i>
+                                درصد حضور
+                            </span>
+
+                        </div>
+
+
+                        <div class="attendance-chart">
+
+                            <div class="chart-y-axis">
+                                <span>۱۰۰٪</span>
+                                <span>۷۵٪</span>
+                                <span>۵۰٪</span>
+                                <span>۲۵٪</span>
+                                <span>۰٪</span>
+                            </div>
+
+
+                            <div class="chart-plot">
+
+                                <div class="chart-grid-lines">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+
+                                <div class="chart-bars">
+
+                                    <div class="chart-column">
+                                        <div class="chart-bar" style="height: 88%"></div>
+                                        <span>شنبه</span>
+                                    </div>
+
+                                    <div class="chart-column">
+                                        <div class="chart-bar" style="height: 94%"></div>
+                                        <span>یکشنبه</span>
+                                    </div>
+
+                                    <div class="chart-column">
+                                        <div class="chart-bar" style="height: 90%"></div>
+                                        <span>دوشنبه</span>
+                                    </div>
+
+                                    <div class="chart-column">
+                                        <div class="chart-bar" style="height: 85%"></div>
+                                        <span>سه‌شنبه</span>
+                                    </div>
+
+                                    <div class="chart-column">
+                                        <div class="chart-bar" style="height: 96%"></div>
+                                        <span>چهارشنبه</span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Student Distribution -->
+                    <article class="dashboard-card distribution-card">
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>توزیع دانش‌آموزان</h3>
+                                <p>بر اساس مقطع تحصیلی</p>
+                            </div>
+
+                            <span class="distribution-icon">▥</span>
+
+                        </div>
+
+
+                        <div class="distribution-total">
+
+                            <strong>۱٬۲۴۰</strong>
+
+                            <span>کل دانش‌آموزان</span>
+
+                        </div>
+
+
+                        <div class="distribution-visual">
+
+                            <div class="distribution-bar">
+                                <span class="distribution-part part-one"></span>
+                                <span class="distribution-part part-two"></span>
+                                <span class="distribution-part part-three"></span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="distribution-list">
+
+                            <div class="distribution-item">
+                                <span class="distribution-dot dot-one"></span>
+                                <span>ابتدایی</span>
+                                <strong>۵۲۰ نفر</strong>
+                            </div>
+
+                            <div class="distribution-item">
+                                <span class="distribution-dot dot-two"></span>
+                                <span>متوسطه اول</span>
+                                <strong>۴۰۰ نفر</strong>
+                            </div>
+
+                            <div class="distribution-item">
+                                <span class="distribution-dot dot-three"></span>
+                                <span>متوسطه دوم</span>
+                                <strong>۳۲۰ نفر</strong>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+
+                <!-- QUICK ACTIONS -->
+                <section class="quick-section" id="classes">
+
+                    <div class="content-heading">
+
+                        <div>
+                            <h2>دسترسی سریع</h2>
+                            <p>بخش‌های پرکاربرد مدیریت مدرسه</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="quick-grid">
+
+                        <a href="#students" class="quick-card">
+
+                            <span class="quick-icon quick-green">♙</span>
+
+                            <span>دانش‌آموزان</span>
+
+                            <small>مشاهده فهرست</small>
+
+                        </a>
+
+
+                        <a href="#teachers" class="quick-card">
+
+                            <span class="quick-icon quick-blue">♧</span>
+
+                            <span>معلمان</span>
+
+                            <small>مدیریت کادر آموزشی</small>
+
+                        </a>
+
+
+                        <a href="#classes" class="quick-card">
+
+                            <span class="quick-icon quick-purple">▤</span>
+
+                            <span>کلاس‌ها</span>
+
+                            <small>مدیریت پایه‌ها</small>
+
+                        </a>
+
+
+                        <a href="#attendance" class="quick-card">
+
+                            <span class="quick-icon quick-orange">◷</span>
+
+                            <span>حضور و غیاب</span>
+
+                            <small>بررسی وضعیت</small>
+
+                        </a>
+
+
+                    </div>
+
+                </section>
+
+
+                <!-- STUDENT TABLE -->
+                <section class="dashboard-card students-table-card" id="students">
+
+                    <div class="card-heading table-heading">
+
+                        <div>
+                            <h3>آخرین دانش‌آموزان ثبت‌شده</h3>
+                            <p>فهرست نمونه دانش‌آموزان مدرسه</p>
+                        </div>
+
+                        <a href="#students" class="view-all-btn">
+                            مشاهده همه
+                            ←
+                        </a>
+
+                    </div>
+
+
+                    <div class="table-responsive">
+
+                        <table class="admin-table">
+
+                            <thead>
+                                <tr>
+                                    <th>نام دانش‌آموز</th>
+                                    <th>کد دانش‌آموزی</th>
+                                    <th>پایه تحصیلی</th>
+                                    <th>کلاس</th>
+                                    <th>وضعیت</th>
+                                </tr>
+                            </thead>
+
+
+                            <tbody>
+
+                                <tr>
+
+                                    <td>
+                                        <div class="table-user">
+                                            <span class="table-avatar avatar-one">ع</span>
+                                            <strong>علی محمدی</strong>
+                                        </div>
+                                    </td>
+
+                                    <td>۱۴۰۵۰۰۱</td>
+
+                                    <td>دهم</td>
+
+                                    <td>دهم تجربی</td>
+
+                                    <td>
+                                        <span class="status-badge status-active">
+                                            فعال
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td>
+                                        <div class="table-user">
+                                            <span class="table-avatar avatar-two">م</span>
+                                            <strong>محمد رضایی</strong>
+                                        </div>
+                                    </td>
+
+                                    <td>۱۴۰۵۰۰۲</td>
+
+                                    <td>یازدهم</td>
+
+                                    <td>یازدهم ریاضی</td>
+
+                                    <td>
+                                        <span class="status-badge status-active">
+                                            فعال
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td>
+                                        <div class="table-user">
+                                            <span class="table-avatar avatar-three">ف</span>
+                                            <strong>فاطمه احمدی</strong>
+                                        </div>
+                                    </td>
+
+                                    <td>۱۴۰۵۰۰۳</td>
+
+                                    <td>نهم</td>
+
+                                    <td>نهم الف</td>
+
+                                    <td>
+                                        <span class="status-badge status-active">
+                                            فعال
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <td>
+                                        <div class="table-user">
+                                            <span class="table-avatar avatar-four">ن</span>
+                                            <strong>نگار کریمی</strong>
+                                        </div>
+                                    </td>
+
+                                    <td>۱۴۰۵۰۰۴</td>
+
+                                    <td>هشتم</td>
+
+                                    <td>هشتم ب</td>
+
+                                    <td>
+                                        <span class="status-badge status-pending">
+                                            در انتظار
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+
+                <!-- BOTTOM GRID -->
+                <section class="bottom-dashboard-grid">
+
+
+                    <!-- ATTENDANCE SUMMARY -->
+                    <article class="dashboard-card attendance-summary" id="attendance">
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>گزارش حضور امروز</h3>
+                                <p>وضعیت دانش‌آموزان</p>
+                            </div>
+
+                            <span class="summary-icon">◷</span>
+
+                        </div>
+
+
+                        <div class="attendance-summary-list">
+
+                            <div class="summary-row">
+
+                                <div class="summary-label">
+                                    <span class="summary-dot dot-present"></span>
+                                    <span>حاضر</span>
+                                </div>
+
+                                <strong>۱٬۱۴۰ نفر</strong>
+
+                            </div>
+
+
+                            <div class="summary-progress">
+                                <span style="width: 92%"></span>
+                            </div>
+
+
+                            <div class="summary-row">
+
+                                <div class="summary-label">
+                                    <span class="summary-dot dot-absent"></span>
+                                    <span>غایب</span>
+                                </div>
+
+                                <strong>۷۰ نفر</strong>
+
+                            </div>
+
+
+                            <div class="summary-progress">
+                                <span class="progress-absent" style="width: 6%"></span>
+                            </div>
+
+
+                            <div class="summary-row">
+
+                                <div class="summary-label">
+                                    <span class="summary-dot dot-late"></span>
+                                    <span>با تأخیر</span>
+                                </div>
+
+                                <strong>۳۰ نفر</strong>
+
+                            </div>
+
+
+                            <div class="summary-progress">
+                                <span class="progress-late" style="width: 2%"></span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ANNOUNCEMENTS -->
+                    <article class="dashboard-card announcements-card" id="announcements">
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>آخرین اطلاعیه‌ها</h3>
+                                <p>اخبار و اطلاعیه‌های مدرسه</p>
+                            </div>
+
+                            <a href="#announcements" class="view-all-btn">
+                                همه اطلاعیه‌ها
+                            </a>
+
+                        </div>
+
+
+                        <div class="announcement-list">
+
+                            <div class="announcement-item">
+
+                                <span class="announcement-icon announcement-green">
+                                    ✉
+                                </span>
+
+                                <div class="announcement-content">
+
+                                    <strong>برگزاری آزمون میان‌ترم</strong>
+
+                                    <p>
+                                        برنامه آزمون‌های میان‌ترم اعلام شد.
+                                    </p>
+
+                                    <small>امروز، ساعت ۱۰:۳۰</small>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="announcement-item">
+
+                                <span class="announcement-icon announcement-blue">
+                                    ▣
+                                </span>
+
+                                <div class="announcement-content">
+
+                                    <strong>جلسه اولیا و مربیان</strong>
+
+                                    <p>
+                                        جلسه هماهنگی اولیا در هفته آینده برگزار می‌شود.
+                                    </p>
+
+                                    <small>دیروز، ساعت ۱۲:۰۰</small>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="announcement-item">
+
+                                <span class="announcement-icon announcement-orange">
+                                    ★
+                                </span>
+
+                                <div class="announcement-content">
+
+                                    <strong>مسابقات فرهنگی مدرسه</strong>
+
+                                    <p>
+                                        ثبت‌نام مسابقات فرهنگی آغاز شد.
+                                    </p>
+
+                                    <small>۲ روز پیش</small>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </section>
+
+
+                <!-- TEACHERS -->
+                <section class="dashboard-card teachers-card" id="teachers">
+
+                    <div class="card-heading">
+
+                        <div>
+                            <h3>کادر آموزشی</h3>
+                            <p>معرفی چند نفر از معلمان مدرسه</p>
+                        </div>
+
+                        <a href="#teachers" class="view-all-btn">
+                            مشاهده همه
+                            ←
+                        </a>
+
+                    </div>
+
+
+                    <div class="teachers-list">
+
+                        <div class="teacher-item">
+
+                            <span class="teacher-avatar teacher-one">م</span>
+
+                            <div>
+                                <strong>مریم حسینی</strong>
+                                <span>دبیر ریاضی</span>
+                            </div>
+
+                            <span class="teacher-status">فعال</span>
+
+                        </div>
+
+
+                        <div class="teacher-item">
+
+                            <span class="teacher-avatar teacher-two">ع</span>
+
+                            <div>
+                                <strong>علی اکبری</strong>
+                                <span>دبیر علوم</span>
+                            </div>
+
+                            <span class="teacher-status">فعال</span>
+
+                        </div>
+
+
+                        <div class="teacher-item">
+
+                            <span class="teacher-avatar teacher-three">س</span>
+
+                            <div>
+                                <strong>سارا محمدی</strong>
+                                <span>دبیر ادبیات</span>
+                            </div>
+
+                            <span class="teacher-status">فعال</span>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- FOOTER -->
+                <footer class="admin-footer">
+
+                    <p>
+                        © تمامی حقوق سامانه مدرسه سبز محفوظ است.
+                    </p>
+
+                    <span>
+                        نسخه نمایشی رابط کاربری
+                    </span>
+
+                </footer>
+
+
+            </main>
+
+        </div>
+
+    </div>
 
 </body>
 </html>
