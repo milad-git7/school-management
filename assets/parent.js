@@ -1,0 +1,1 @@
+(()=>{const S=window.School;if(!S)return;const u=S.requireRole('parent');if(!u)return;document.querySelector('.parent-logout-link')?.addEventListener('click',e=>{e.preventDefault();S.clearSession();location.href='login.html'});})();
